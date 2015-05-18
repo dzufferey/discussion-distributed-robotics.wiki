@@ -7,4 +7,4 @@ What are the needs for this task and what are the good programming abstraction.
 
 The raw material to discuss and brainstorm.
 
-- [PL perspective (Damien Zufferey)](../DZ_proposal)
+- [PL perspective (Damien Zufferey)](DZ_proposal)
